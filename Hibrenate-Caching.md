@@ -7,3 +7,6 @@
 ### Second Level Cache
 * https://howtodoinjava.com/hibernate/how-hibernate-second-level-cache-works/
 * https://www.journaldev.com/2980/hibernate-ehcache-hibernate-second-level-cache
+
+Inheritence Mapping
+* https://www.javatpoint.com/hibernate-inheritance-mapping-tutorial
