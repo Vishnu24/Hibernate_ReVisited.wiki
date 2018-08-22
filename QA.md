@@ -2,7 +2,17 @@
 
 **Q1. Difference b/w get()  and load() method ?**
 
+**Answer** 
+* https://www.java4s.com/hibernate/difference-between-hibernate-get-and-load-methods/
+* https://www.mkyong.com/hibernate/different-between-session-get-and-session-load/
+
+
+
 **Q2. What is difference between Hibernate save(), saveOrUpdate() and persist() methods??**
+**Answer**
+* http://www.java67.com/2016/01/difference-between-save-saveorupdate-and-persist-in-Hibernate.html
+* https://www.journaldev.com/3481/hibernate-session-merge-vs-update-save-saveorupdate-persist-example
+* https://javarevisited.blogspot.com/2012/09/difference-hibernate-save-vs-persist-and-saveOrUpdate.html
 
 **Q3. What is optimistic locking? How can you use it with Hibernate?**
 
