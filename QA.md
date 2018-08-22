@@ -15,6 +15,8 @@
 * https://javarevisited.blogspot.com/2012/09/difference-hibernate-save-vs-persist-and-saveOrUpdate.html
 
 **Q3. What is optimistic locking? How can you use it with Hibernate?**
+**Answer**
+* http://docs.jboss.org/hibernate/orm/4.0/devguide/en-US/html/ch05.html
 
 **Q4 What is a lazy association?**
 
@@ -39,4 +41,7 @@
 **Q13 How can we do mutilevel Inheritence Mapping ?**
 
 Answer https://stackoverflow.com/questions/1883841/mapping-multi-level-inheritance-in-hibernate-with-annotations
+
+Concurrency Concept Can be Read Here.
+https://vladmihalcea.com/tutorials/hibernate/
 
