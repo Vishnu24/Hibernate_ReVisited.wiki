@@ -8,6 +8,8 @@ Hibernate Architecture
 ![Hibernate Architecture](https://howtodoinjava.com/wp-content/uploads/2013/02/Hibernate-Architecture.png)
 
 
+Fetching Strategy
+https://www.mkyong.com/hibernate/hibernate-fetching-strategies-examples/
 
 Reference
 * [Complete Hibernate Reference](https://www.tutorialspoint.com/hibernate/hibernate_overview.htm)
