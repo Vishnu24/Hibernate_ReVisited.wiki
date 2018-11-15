@@ -9,7 +9,14 @@ Hibernate Architecture
 
 
 Fetching Strategy
+
 https://www.mkyong.com/hibernate/hibernate-fetching-strategies-examples/
+
+Cascade Types
+https://howtodoinjava.com/hibernate/hibernate-jpa-cascade-types/
+
+Lazy Loading
+https://howtodoinjava.com/hibernate/lazy-loading-in-hibernate/
 
 Reference
 * [Complete Hibernate Reference](https://www.tutorialspoint.com/hibernate/hibernate_overview.htm)
